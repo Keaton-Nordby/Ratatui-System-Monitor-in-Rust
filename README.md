@@ -1,7 +1,3 @@
-# Ratatui System Monitor
-
-A lightweight, real-time system monitor built with **Rust**, **Ratatui**, and **sysinfo**. Displays live system resource usage through a terminal-based dashboard.
-
 ## Features
 - Live CPU usage and per-core statistics
 - Memory usage and total system memory
